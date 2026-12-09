@@ -663,7 +663,7 @@ def agent_graph(svg: Svg, cx, cy):
             f'<animate attributeName="stroke-dashoffset" values="20;0" dur="1.1s" repeatCount="indefinite"/></path>'
         )
     for i, (path, color) in enumerate(edges):
-        begin = num(round(i * 1.05, 2))
+        begin = num(-round(i * 1.05, 2)) if i else "0"
         for radius, extra, peak in ((4.5, f' filter="url(#{blur})"', 0.9), (2.4, "", 1)):
             motion.append(
                 f'<circle r="{radius}" fill="{color}"{extra} opacity="0">'
@@ -671,14 +671,14 @@ def agent_graph(svg: Svg, cx, cy):
                 f'<animate attributeName="opacity" dur="4.2s" begin="{begin}s" repeatCount="indefinite" values="0;{peak};{peak};0;0" keyTimes="0;0.06;0.38;0.44;1"/></circle>'
             )
     for i, (path, c1, c2) in enumerate(argue):
-        begin = num(0.6 + i * 1.3)
+        begin = -(0.6 + i * 1.3)
         for color, offset in ((c1, 0), (c2, 1.35)):
             motion.append(
                 f'<circle r="2.6" fill="{color}">'
-                f'<animateMotion dur="2.7s" begin="{num(float(begin) + offset)}s" repeatCount="indefinite" '
+                f'<animateMotion dur="2.7s" begin="{num(begin - offset)}s" repeatCount="indefinite" '
                 f'keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" path="{path}"/></circle>'
             )
-    for begin in ("0s", "1.05s"):
+    for begin in ("0s", "-1.05s"):
         motion.append(
             f'<circle cx="{cx}" cy="{cy}" r="{r_ref}" fill="none" stroke="{INK["cyan"]}" stroke-width="1.2" opacity="0">'
             f'<animate attributeName="r" values="{r_ref};{r_ref + 30}" dur="2.1s" begin="{begin}" repeatCount="indefinite"/>'
