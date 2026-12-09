@@ -1,0 +1,292 @@
+{
+  "user": "AhmedIrfan7",
+  "name": "Ahmed Irfan",
+  "role": "Agentic AI Engineer",
+  "focus": "multi-agent systems · RAG · fine-tuning · automation",
+  "typing": [
+    "Agents argue. I referee.",
+    "I design the graph agents reason through.",
+    "I build the pipes that keep them honest.",
+    "I ship the thing a real user can click."
+  ],
+  "pills": [
+    {
+      "text": "open to freelance & full-time",
+      "dot": "green"
+    },
+    {
+      "text": "BSCS @ FAST-NUCES"
+    }
+  ],
+  "links": [
+    {
+      "id": "portfolio",
+      "label": "Portfolio",
+      "icon": "globe"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "icon": "linkedin"
+    },
+    {
+      "id": "email",
+      "label": "ahmedirfancodes@gmail.com",
+      "icon": "mail"
+    }
+  ],
+  "featured": [
+    {
+      "repo": "agentforge",
+      "title": "AgentForge",
+      "blurb": "Multi-tenant AI platform: an org uploads its knowledge, configures specialized agents and ships them as chat and voice assistants in one embeddable widget.",
+      "metrics": [
+        "300/300 roadmap steps",
+        "tenant isolation (RLS)"
+      ],
+      "tags": [
+        "FastAPI",
+        "LangGraph",
+        "Next.js",
+        "pgvector"
+      ]
+    },
+    {
+      "repo": "file_mind",
+      "title": "File Atlas",
+      "blurb": "Local-first desktop app that maps every file you own: BLAKE3 duplicate detection, a storage treemap and natural-language search with a local model.",
+      "metrics": [
+        "<100 ms search",
+        "Windows · macOS · Linux"
+      ],
+      "tags": [
+        "Rust",
+        "Tauri",
+        "TypeScript",
+        "Ollama"
+      ]
+    },
+    {
+      "repo": "n8n_dental_rag_orchestration",
+      "title": "Dental AI Receptionist",
+      "blurb": "Voice and chat receptionist built as 10 n8n workflows: point it at a clinic URL and it fans each question out to pricing, booking and FAQ agents in parallel.",
+      "metrics": [
+        "14/14 grounding evals",
+        "every webhook authed"
+      ],
+      "tags": [
+        "n8n",
+        "Qdrant",
+        "Postgres",
+        "Voice"
+      ]
+    },
+    {
+      "repo": "hr_resume_screening",
+      "title": "ResumeIQ",
+      "blurb": "Two-stage OpenAI pipeline extracts a profile from every resume, scores it on a weighted rubric and explains why. The AI email composer never sends on its own.",
+      "metrics": [
+        "weighted rubric scoring",
+        "no auto-send"
+      ],
+      "tags": [
+        "Next.js",
+        "n8n",
+        "OpenAI",
+        "Gmail API"
+      ]
+    },
+    {
+      "repo": "LeadGenerationSystem",
+      "title": "Lead Generation System",
+      "blurb": "A spreadsheet row becomes a live preview site: scrape the prospect, generate a redesign spec, push it to a new repo, deploy on GitHub Pages and email the URL.",
+      "metrics": [
+        "4 n8n workflows",
+        "idempotent by construction"
+      ],
+      "tags": [
+        "n8n",
+        "OpenAI",
+        "GitHub API",
+        "Next.js"
+      ]
+    },
+    {
+      "repo": "RagPipelineChatBot-GermanDataset",
+      "title": "Driving-School Pricing Bot",
+      "blurb": "Bilingual German and English chatbot built on one rule: never guess a price. Every number comes from a verified store, checked against the source PDFs.",
+      "metrics": [
+        "100% price accuracy",
+        "80 tests passing"
+      ],
+      "tags": [
+        "FastAPI",
+        "Hybrid RAG",
+        "n8n",
+        "Docker"
+      ]
+    },
+    {
+      "repo": "multi-agent-research-assistant",
+      "title": "Multi-Agent Research Assistant",
+      "blurb": "Four LangGraph agents (Clarity, Research, Validator, Synthesis) route on confidence scores, ask when a question is ambiguous and stream the answer live.",
+      "metrics": [
+        "4 agents",
+        "human-in-the-loop"
+      ],
+      "tags": [
+        "LangGraph",
+        "FastAPI",
+        "React 19",
+        "Anthropic"
+      ]
+    },
+    {
+      "repo": "PeerLess.AI",
+      "title": "PeerLess.AI",
+      "blurb": "Seven agents flag research-integrity issues in papers: GRIM and statcheck recomputation, Crossref DOI checks. Findings for human review, never verdicts.",
+      "metrics": [
+        "7 agents",
+        "National AI Hackathon '26"
+      ],
+      "tags": [
+        "Streamlit",
+        "Groq",
+        "Llama 3.3",
+        "Crossref"
+      ]
+    }
+  ],
+  "toolbox": [
+    {
+      "label": "agents & llms",
+      "accent": "cyan",
+      "items": [
+        "LangGraph",
+        "LangChain",
+        "Anthropic",
+        "OpenAI",
+        "Groq",
+        "Ollama",
+        "MCP"
+      ]
+    },
+    {
+      "label": "retrieval & ml",
+      "accent": "violet",
+      "items": [
+        "RAG",
+        "Qdrant",
+        "pgvector",
+        "Pinecone",
+        "FAISS",
+        "QLoRA",
+        "Hugging Face"
+      ]
+    },
+    {
+      "label": "backend & automation",
+      "accent": "sky",
+      "items": [
+        "Python",
+        "FastAPI",
+        "n8n",
+        "Redis",
+        "PostgreSQL",
+        "MongoDB",
+        "Docker"
+      ]
+    },
+    {
+      "label": "frontend & apps",
+      "accent": "pink",
+      "items": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "Tauri",
+        "Streamlit",
+        "Vercel"
+      ]
+    },
+    {
+      "label": "systems & tooling",
+      "accent": "green",
+      "items": [
+        "Rust",
+        "C++",
+        "x86 Assembly",
+        "GitHub Actions",
+        "Linux"
+      ]
+    }
+  ],
+  "languages": {
+    "exclude": [
+      "Jupyter Notebook"
+    ],
+    "top": 6
+  },
+  "upstream": {
+    "rows": 4
+  },
+  "more": [
+    {
+      "repo": "UrbanFix_WebApp",
+      "title": "UrbanFix",
+      "blurb": "Civic issue tracker: citizens pin problems on a live map, admins triage them from a dashboard.",
+      "tags": [
+        "Next.js 15",
+        "MongoDB",
+        "Leaflet"
+      ]
+    },
+    {
+      "repo": "fahrschule-mistral-finetune",
+      "title": "Mistral-7B QLoRA",
+      "blurb": "Domain fine-tune of Mistral-7B on a 6 GB laptop GPU, exported to GGUF for Ollama and grounded by a RAG layer.",
+      "tags": [
+        "Unsloth",
+        "QLoRA",
+        "Ollama"
+      ]
+    },
+    {
+      "repo": "Enterprise_Agentic_Workflow_Engine",
+      "title": "Agentic Workflow Engine",
+      "blurb": "Natural-language goals run by LangChain agents and streamed live over WebSockets to a React dashboard.",
+      "tags": [
+        "LangChain",
+        "FAISS",
+        "WebSocket"
+      ]
+    },
+    {
+      "repo": "RACE-QuizEngine",
+      "title": "RACE QuizEngine",
+      "blurb": "Builds reading-comprehension quizzes with an LR + SVM + Naive Bayes ensemble. No LLM involved.",
+      "tags": [
+        "scikit-learn",
+        "Streamlit"
+      ]
+    },
+    {
+      "repo": "SuperMarioBros_MASM",
+      "title": "Super Mario in x86",
+      "blurb": "Scrolling levels, physics, enemies and a day/night cycle, written in pure MASM assembly.",
+      "tags": [
+        "x86 MASM",
+        "Irvine32"
+      ]
+    },
+    {
+      "repo": "SonicClassicHeroes",
+      "title": "Sonic Classic Heroes",
+      "blurb": "Momentum-based Sonic physics, sprite animation and custom level layouts in C++.",
+      "tags": [
+        "C++",
+        "SFML"
+      ]
+    }
+  ]
+}
